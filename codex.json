@@ -15,28 +15,32 @@
       "content": "He's only five.",
       "start_frame": 0,
       "end_frame": 90,
-      "animation": "fade_in",
+      "animation": "pop",
       "emotion_weight": "setup",
-      "font": "Arial Black",
-      "size": 64,
+      "font": "Impact, Arial Black, sans-serif",
+      "size": 96,
       "color": "#FFFFFF",
       "stroke_color": "#000000",
-      "stroke_width": 3,
-      "position": "center_bottom"
+      "stroke_width": 4,
+      "shadow": "2px 4px 8px rgba(0,0,0,0.9)",
+      "position": "center_left",
+      "letter_spacing": "0em"
     },
     {
       "id": "txt_02",
       "content": "Saved his candy all day.",
       "start_frame": 90,
       "end_frame": 210,
-      "animation": "typewriter",
+      "animation": "fade_in",
       "emotion_weight": "context",
-      "font": "Arial Black",
-      "size": 58,
-      "color": "#FFE0B2",
+      "font": "Impact, Arial Black, sans-serif",
+      "size": 112,
+      "color": "#FFFFFF",
       "stroke_color": "#000000",
-      "stroke_width": 3,
-      "position": "center_bottom"
+      "stroke_width": 4,
+      "shadow": "2px 4px 8px rgba(0,0,0,0.9)",
+      "position": "center_left",
+      "letter_spacing": "0em"
     },
     {
       "id": "txt_03",
@@ -45,12 +49,14 @@
       "end_frame": 360,
       "animation": "fade_in",
       "emotion_weight": "emotional_peak",
-      "font": "Arial Black",
-      "size": 62,
-      "color": "#FFCC80",
+      "font": "Impact, Arial Black, sans-serif",
+      "size": 120,
+      "color": "#00FF00",
       "stroke_color": "#000000",
-      "stroke_width": 3,
-      "position": "center"
+      "stroke_width": 4,
+      "shadow": "2px 4px 8px rgba(0,0,0,0.9)",
+      "position": "center_left",
+      "letter_spacing": "0em"
     },
     {
       "id": "txt_04",
@@ -59,38 +65,42 @@
       "end_frame": 540,
       "animation": "pop",
       "emotion_weight": "twist",
-      "font": "Arial Black",
-      "size": 72,
-      "color": "#FFFFFF",
+      "font": "Impact, Arial Black, sans-serif",
+      "size": 134,
+      "color": "#00FF00",
       "stroke_color": "#000000",
       "stroke_width": 4,
-      "position": "center"
+      "shadow": "2px 4px 8px rgba(0,0,0,0.9)",
+      "position": "center",
+      "letter_spacing": "0em"
     },
     {
       "id": "txt_05",
       "content": "Love has no age.",
       "start_frame": 540,
       "end_frame": 900,
-      "animation": "fade_in_slow",
+      "animation": "fade_in",
       "emotion_weight": "resolution",
-      "font": "Arial Black",
-      "size": 56,
-      "color": "#FFE0B2",
+      "font": "Impact, Arial Black, sans-serif",
+      "size": 112,
+      "color": "#FFFFFF",
       "stroke_color": "#000000",
-      "stroke_width": 3,
-      "position": "center_bottom"
+      "stroke_width": 4,
+      "shadow": "2px 4px 8px rgba(0,0,0,0.9)",
+      "position": "center_left",
+      "letter_spacing": "0em"
     }
   ],
   "zoom_keyframes": [
     {
       "frame": 0,
-      "scale": 1.0,
+      "scale": 1.05,
       "target_x": 0.5,
       "target_y": 0.35
     },
     {
       "frame": 90,
-      "scale": 1.1,
+      "scale": 1.15,
       "target_x": 0.52,
       "target_y": 0.38
     },
@@ -102,20 +112,21 @@
     },
     {
       "frame": 360,
-      "scale": 1.15,
+      "scale": 1.25,
       "target_x": 0.5,
       "target_y": 0.42
     },
     {
       "frame": 540,
-      "scale": 1.3,
+      "scale": 1.4,
       "target_x": 0.5,
       "target_y": 0.4
     }
   ],
   "color_preset": "warm_vibrant",
-  "color_css_filter": "contrast(1.1) saturate(1.3) brightness(1.05) hue-rotate(5deg)",
+  "color_css_filter": "contrast(1.2) saturate(1.15) brightness(1.05) hue-rotate(3deg)",
   "enhance_4k": true,
+  "vignette": 0.2,
   "sfx_timeline": [
     {
       "frame": 0,
